@@ -3,28 +3,28 @@
 class Apollosim < Formula
   desc "Terminal simulator of the Apollo missions around the Apollo Guidance Computer"
   homepage "https://jjmartres.github.io/apollosim/"
-  version "0.4.0"
+  version "0.5.0"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/jjmartres/apollosim/releases/download/v0.4.0/apollosim-v0.4.0-aarch64-apple-darwin.tar.gz"
-      sha256 "049b01e9c1f9a60944b47d3348737c6ec7d801a4bfb06ea76e46320b5843da43"
+      url "https://github.com/jjmartres/apollosim/releases/download/v0.5.0/apollosim-v0.5.0-aarch64-apple-darwin.tar.gz"
+      sha256 "d8a1d62f1bce20a26b8e797dc3a1523e95cb0d1732497092afa39d4c77abea5b"
     end
     on_intel do
-      url "https://github.com/jjmartres/apollosim/releases/download/v0.4.0/apollosim-v0.4.0-x86_64-apple-darwin.tar.gz"
-      sha256 "f9f33113c7b290a906bc50e810da67e043608272b6175b5513faf5c204adede9"
+      url "https://github.com/jjmartres/apollosim/releases/download/v0.5.0/apollosim-v0.5.0-x86_64-apple-darwin.tar.gz"
+      sha256 "969df675c90b678b328c4ee7102b3c85e42397cd49ac2ba3033564f4316b65e3"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/jjmartres/apollosim/releases/download/v0.4.0/apollosim-v0.4.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "ba6c6fdde755cda6d0a5fa21364d371760fbd1696ab452c8fae7983087b2f5a2"
+      url "https://github.com/jjmartres/apollosim/releases/download/v0.5.0/apollosim-v0.5.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "518cf9bf0310be0554999306240442be8fa768399ff7326c6c0b4513dbe65bc1"
     end
     on_intel do
-      url "https://github.com/jjmartres/apollosim/releases/download/v0.4.0/apollosim-v0.4.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "709d890a6390e1c391f6479407ed69d5db55074044fc68ac7e8aceafd84133a6"
+      url "https://github.com/jjmartres/apollosim/releases/download/v0.5.0/apollosim-v0.5.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "e185e77cc0ba4bbcb9fdde325ff3b98af6ac551191a2415f1cf7a2cbd105e74b"
     end
   end
 
